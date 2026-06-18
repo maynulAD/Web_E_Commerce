@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "name": "LG Refrigerator",
+    "description": "Double door fridge, stainless finish. Energy efficient.",
+    "category": "Appliances",
+    "price": 350.00,
+    "stock": 5,
+    "image": "fridge.jpg"
+  },
+  {
+    "id": 2,
+    "name": "VW 32\" Smart TV",
+    "description": "32-inch Smart LED TV with apps and HDMI inputs.",
+    "category": "Electronics",
+    "price": 220.00,
+    "stock": 10,
+    "image": "tv.jpeg"
+  },
+  {
+    "id": 3,
+    "name": "Smart Phone",
+    "description": "Iphone 16",
+    "category": "Electronics",
+    "price": 250.00,
+    "stock": 14,
+    "image": "phone.png"
+  },
+  {
+    "id": 4,
+    "name": "Washing Machine",
+    "description": "washing machine with smart technology, stainless finish. Energy efficient.",
+    "category": "Appliances",
+    "price": 350.00,
+    "stock": 5,
+    "image": "washing machine.png"
+  },
+  {
+    "id": 5,
+    "name": "Smart Stove",
+    "description": "For smart cooking",
+    "category": "Electronics",
+    "price": 320.00,
+    "stock": 14,
+    "image": "stove.png"
+  },
+  {
+    "id": 6,
+    "name": "Pureit Water Filter",
+    "description": "Pures water",
+    "category": "Appliances",
+    "price": 250.00,
+    "stock": 14,
+    "image": "filter.png"
+  },
+  {
+    "id": 7,
+    "name": "Smart Electric Kattle",
+    "description": "Electric Kattle",
+    "category": "Electronics",
+    "price": 110.00,
+    "stock": 17,
+    "image": "katle.png"
+  }
+]

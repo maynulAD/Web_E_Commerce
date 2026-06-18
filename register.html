@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Register</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header"><div class="brand">My E-Shop</div></header>
+
+  <main class="container small">
+    <h2>Create an account</h2>
+    <form id="registerForm">
+      <label>Full name<input name="name" required></label>
+      <label>Email<input name="email" type="email" required></label>
+      <label>Password<input name="password" type="password" required></label>
+      <label>Phone<input name="phone"></label>
+      <label>Address<textarea name="address"></textarea></label>
+      <button type="submit">Register</button>
+    </form>
+    <p id="registerMsg" class="msg"></p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My E-Shop</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">My E-Shop</div>
+    <nav>
+      <a href="index.html">Shop</a>
+      <a href="cart.html">Cart</a>
+      <a href="register.html">Register</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="search-row">
+      <input id="searchInput" placeholder="Search products or category..." />
+      <select id="categorySelect">
+        <option value="">All categories</option>
+      </select>
+    </section>
+
+    <section id="products" class="grid"></section>
+  </main>
+
+  <footer class="site-footer">
+    <small>Demo shop • Images loaded from same folder</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
